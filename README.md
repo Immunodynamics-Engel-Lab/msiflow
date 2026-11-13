@@ -25,9 +25,9 @@ automated workflows for reproducible and scalable multimodal mass spectrometry i
 [![GitHub Repo stars](https://img.shields.io/github/stars/Immunodynamics-Engel-Lab/msiflow)](https://github.com/Immunodynamics-Engel-Lab/msiflow) 
 &nbsp;
 
-## 🆕 What's new in msiFlow v2.0.0
+## ⭐ What's new in msiFlow 2.0
 
-**msiFlow v2.0.0 introduces an updated MSI pre-processing workflow to improve the accuracy, transparency, and scalability of MSI data processing and downstream analysis.**
+**msiFlow 2.0 introduces an updated MSI pre-processing workflow to improve the accuracy, transparency, and scalability of MSI data processing and downstream analysis.**
 
 ### Main updates
 
@@ -37,9 +37,14 @@ automated workflows for reproducible and scalable multimodal mass spectrometry i
 - **Quality Control Visualisations**
 - **Computational Efficiency** 
 
+For more details, check out our latest preprint:
+
+[![bioRxiv](https://img.shields.io/badge/preprint-bioRxiv-orange)](https://doi.org/10.64898/2026.11.11.765722)
+
+
 ### Docker images
 
-The v2.0.0 Docker images are available on Docker Hub:
+The 2.0 Docker images are available on Docker Hub:
 
 - **CLI:** `docker pull phispa1812/msiflow_cli:v2.0.0`
 - **GUI:** `docker pull phispa1812/msiflow_gui:v2.0.0`
@@ -50,7 +55,7 @@ For reproducibility, we recommend specifying the version tag when running msiFlo
 
 ### Datasets
 
-The datasets listed below were used to evaluate msiFlow v2.0.0 in comparison with msiFlow v1.0.0:
+The datasets listed below were used to evaluate msiFlow 2.0 in comparison with msiFlow 1.0:
 
 - MALDI-2 MSI data from head and neck cancer tissue samples are available [here](https://datastore.uni-muenster.de/records/b2892-0g370) 
 - MALDI-2 MSI single-cell data from blood-derived neutrophils obtained from healthy individuals and patients with liver cirrhosis are available on [Zenodo]()
@@ -62,8 +67,8 @@ Please refer to the individual workflow READMEs for the corresponding dataset re
 
 ### Configuration files
 
-The configuration files provided [here](./msi_preprocessing_flow/data/) correspond to the datasets used for evaluating msiFlow v2.0.0 against msiFlow v1.0.0. 
-They provide the settings for both versions needed to reproduce the results presented in our manuscript (coming soon).
+The configuration files provided [here](./msi_preprocessing_flow/data/) correspond to the datasets used for evaluating msiFlow 2.0 against msiFlow 1.0. 
+They provide the settings for both versions needed to reproduce the results presented in our manuscript.
 
 ## About msiFlow
 msiFlow contains 7 snakemake workflows:
@@ -172,9 +177,17 @@ Generally all example data to test the workflows can be found on Zenodo:
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.11913042.svg)](https://doi.org/10.5281/zenodo.11913042)
 
 ## 📄 Paper
-Check out the paper: [msiFlow: automated workflows for reproducible and scalable multimodal mass spectrometry imaging and microscopy data analysis](https://doi.org/10.1038/s41467-024-55306-7) 
+**Original msiFlow publication**
+
+[msiFlow: automated workflows for reproducible and scalable multimodal mass spectrometry imaging and microscopy data analysis](https://doi.org/10.1038/s41467-024-55306-7) 
 
 Published in *Nature Communications*, 2025.
+
+**New developments - msiFlow 2.0**
+
+[msiFlow 2.0: Extending Mass Spectrometry Imaging Workflows with Mass Recalibration, Annotation, Batch Correction, and Visual Quality Control](https://doi.org/10.64898/2026.11.11.765722)
+
+Available as a preprint on *bioRxiv*, 2026. 
 
 ## ✉️ Correspondence
 [**Prof. Dr. Daniel R. Engel**](mailto:danielrobert.engel@uk-essen.de): Department of Immunodynamics, Institute of Experimental Immunology and Imaging, University Hospital Essen, Essen, Germany
